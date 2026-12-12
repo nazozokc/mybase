@@ -10,6 +10,7 @@ import { calendarCommand } from "./commands/calendar/index.ts";
 import { initCommand } from "./commands/init/index.ts";
 import { version } from "./version.ts";
 import { CLI_COMMAND_NAME } from "./constant/app.ts";
+import { scheduleCommand } from "./commands/schedule/index.ts";
 
 const mainCommand = define({
   name: CLI_COMMAND_NAME,
@@ -26,6 +27,7 @@ await cli(process.argv.slice(2), mainCommand, {
     template: templateCommand,
     search: searchCommand,
     calendar: calendarCommand,
+    schedule: scheduleCommand,
     init: initCommand,
   },
 });
